@@ -1,20 +1,20 @@
 {
-  "name": "file_read_backwards",
-  "package": "file-read-backwards",
-  "version": "1.0.0",
-  "title": "مكتبة file_read_backwards — مكتبة file_read_backwards للغة APL للغة APL",
-  "description": "مكتبة file_read_backwards للغة APL. كلمات عربية للغة APL تلف حزمة file_read_backwards.",
-  "entry": "file_read_backwards_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "file-read-backwards"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "file_read_backwards"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-file_read_backwards"
+ "name": "file_read_backwards",
+ "package": "file-read-backwards",
+ "version": "1.0.0",
+ "title": "مكتبة file_read_backwards للغة APL",
+ "description": "مكتبة file_read_backwards للغة APL. كلمات عربية للغة APL تلف حزمة file_read_backwards.",
+ "entry": "file_read_backwards_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "file-read-backwards"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "file_read_backwards"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-file_read_backwards"
 }
